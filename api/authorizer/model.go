@@ -123,11 +123,11 @@ type PrincipalKeyImport struct {
 // ApiIdentities end user authorization request definition.
 type ApiIdentities struct {
 	PublicKey string `json:"public_key,omitempty"`
-	HostID    string `json:"host_id,omitempty"`
+	HostID    string `json:"hostid,omitempty"`
 	Hostname  string `json:"hostname,omitempty"`
 	Username  string `json:"username,omitempty"`
 	Service   string `json:"service,omitempty"`
-	RoleID    string `json:"role_id,omitempty"`
+	RoleID    string `json:"roleid,omitempty"`
 }
 
 // ApiIdentitiesResponse api identities response definition.
