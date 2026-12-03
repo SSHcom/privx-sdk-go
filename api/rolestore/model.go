@@ -355,7 +355,7 @@ type AuthorizedKey struct {
 
 // UserSettings user settings update request definition.
 type UserSettings struct {
-	Locale            UserLocale              `json:"locale,omitempty"`
+	Locale            string                  `json:"locale,omitempty"`
 	RDPClient         UserRDPClient           `json:"rdpClient,omitempty"`
 	SSHClient         UserSSHClient           `json:"sshClient,omitempty"`
 	ConnectionHistory []UserConnectionHistory `json:"connectionHistory,omitempty"`
@@ -421,11 +421,6 @@ type UserSSHClient struct {
 	ScrollbackLength  int    `json:"scrollbackLength,omitempty"`
 }
 
-// UserLocale user locale settings definition.
-type UserLocale struct {
-	Locale string `json:"locale,omitempty"`
-}
-
 // UserRDPClient user rdp client settings definition.
 type UserRDPClient struct {
 	KeyboardLayout            string  `json:"keyboardLayout,omitempty"`
@@ -465,6 +460,7 @@ type Role struct {
 	Permissions          []string         `json:"permissions"`
 	AccessGroupID        string           `json:"access_group_id"`
 	CreatedByDirectory   string           `json:"owner_src"`
+	DelegatedEditable    bool             `json:"delegated_editable"`
 	PrincipalPublicKeys  []string         `json:"principal_public_key_strings,omitempty"`
 	PermitAgent          bool             `json:"permit_agent,omitempty"`
 	SourceRules          SourceRule       `json:"source_rules,omitempty"`

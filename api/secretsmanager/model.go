@@ -12,7 +12,7 @@ type HostSecretMetadata struct {
 type AccountSecret struct {
 	Account           string     `json:"account"`
 	HostID            string     `json:"host_id"`
-	RotationInitiated *time.Time `json:"rotation_initiate,omitempty"`
+	RotationInitiated *time.Time `json:"rotation_initiated,omitempty"`
 	LastRotated       *time.Time `json:"last_rotated,omitempty"`
 	LastError         *time.Time `json:"last_error,omitempty"`
 	LastErrorDetails  string     `json:"last_error_details"`
