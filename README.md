@@ -65,7 +65,7 @@ func authorize() restapi.Authorizer {
 // 2. Create HTTP transport for PrivX API
 func curl() restapi.Connector {
 	return restapi.New(
-		restapi.Auth(authorize())
+		restapi.Auth(authorize()),
 		restapi.UseConfigFile(config),
 		restapi.UseEnvironment(),
 		// Fallback method, in case base url is not defined in config or env
@@ -103,7 +103,7 @@ curl := restapi.New(
 	// attempt to read environment
 	restapi.UseEnvironment(),
 	// attempt to fetch data from command line flags
-	restapi.BaseURL(/* command line value */)
+	restapi.BaseURL(/* command line value */),
 )
 ```
 
